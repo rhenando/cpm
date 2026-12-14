@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import { trackSavedEnquiry } from "@/lib/analytics";
+import { PendingOverlay } from "@/components/form-loading-overlay";
 
 export function LeadForm({ compact = false }: { compact?: boolean }) {
   const formRef = useRef<HTMLFormElement>(null);
@@ -44,6 +45,7 @@ export function LeadForm({ compact = false }: { compact?: boolean }) {
       className="grid gap-4"
       onSubmit={submit}
     >
+      {status === "submitting" ? <PendingOverlay label="Sending your enquiry…" /> : null}
       <div className="absolute -left-[9999px]" aria-hidden="true">
         <label htmlFor="company">Company website</label>
         <input id="company" name="company" tabIndex={-1} autoComplete="off" />

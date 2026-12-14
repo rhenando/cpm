@@ -1,4 +1,10 @@
 export type SiteSettings = {
+  siteName: string;
+  headerLogo: string;
+  footerLogo: string;
+  footerCopyright: string;
+  footerButtonLabel: string;
+  footerButtonHref: string;
   address: string;
   phone: string;
   secondaryPhone: string;
@@ -16,6 +22,12 @@ export type SiteSettings = {
 };
 
 export const defaultSiteSettings: SiteSettings = {
+  siteName: "Cordova Property Management",
+  headerLogo: "/images/optimized/cordova-logo-header.webp",
+  footerLogo: "/images/optimized/cordova-logo-footer.webp",
+  footerCopyright: "Copyright 2026 Cordova Property Management",
+  footerButtonLabel: "Contact us",
+  footerButtonHref: "/contact",
   address: "The One Tower, Sheikh Zayed Rd, Tecom, Barsha Heights, Dubai, UAE",
   phone: "+971 58 628 7157",
   secondaryPhone: "+971 58 245 2703",

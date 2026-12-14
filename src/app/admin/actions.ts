@@ -80,13 +80,13 @@ export async function publishPost(formData: FormData) {
   const pdfs = formData.getAll("pdf").filter((file): file is File => file instanceof File && file.size > 0);
   const images = formData.getAll("image").filter((file): file is File => file instanceof File && file.size > 0);
   const publishDate = getPublishDate(formData.get("publishAt"));
-  if (!publishDate) redirect("/admin?error=invalid-date");
-  if (!pdfs.length || !images.length) redirect("/admin?error=missing-files");
-  if (pdfs.length !== images.length) redirect("/admin?error=file-count-mismatch");
-  if (pdfs.length > MAX_BATCH_SIZE) redirect("/admin?error=batch-too-large");
-  if (pdfs.some((pdf) => pdf.type !== "application/pdf" || pdf.size > MAX_PDF_SIZE)) redirect("/admin?error=invalid-pdf");
-  if (images.some((image) => !ALLOWED_IMAGES.has(image.type) || image.size > MAX_IMAGE_SIZE)) redirect("/admin?error=invalid-image");
-  if (pdfs.some((pdf, index) => pdf.size + images[index].size > MAX_COMBINED_SIZE)) redirect("/admin?error=files-too-large");
+  if (!publishDate) redirect("/admin/posts?error=invalid-date");
+  if (!pdfs.length || !images.length) redirect("/admin/posts?error=missing-files");
+  if (pdfs.length !== images.length) redirect("/admin/posts?error=file-count-mismatch");
+  if (pdfs.length > MAX_BATCH_SIZE) redirect("/admin/posts?error=batch-too-large");
+  if (pdfs.some((pdf) => pdf.type !== "application/pdf" || pdf.size > MAX_PDF_SIZE)) redirect("/admin/posts?error=invalid-pdf");
+  if (images.some((image) => !ALLOWED_IMAGES.has(image.type) || image.size > MAX_IMAGE_SIZE)) redirect("/admin/posts?error=invalid-image");
+  if (pdfs.some((pdf, index) => pdf.size + images[index].size > MAX_COMBINED_SIZE)) redirect("/admin/posts?error=files-too-large");
 
   const publishedSlugs: string[] = [];
   for (let index = 0; index < pdfs.length; index++) {
@@ -97,9 +97,9 @@ export async function publishPost(formData: FormData) {
       content = cleanPdfText(await extractPdfText(new Uint8Array(await pdf.arrayBuffer())));
     } catch (error) {
       console.error(`Unable to process uploaded PDF ${pdf.name}:`, error);
-      redirect(`/admin?error=${publishedSlugs.length ? "batch-partial" : "pdf-processing-failed"}`);
+      redirect(`/admin/posts?error=${publishedSlugs.length ? "batch-partial" : "pdf-processing-failed"}`);
     }
-    if (content.length < 100) redirect(`/admin?error=${publishedSlugs.length ? "batch-partial" : "empty-pdf"}`);
+    if (content.length < 100) redirect(`/admin/posts?error=${publishedSlugs.length ? "batch-partial" : "empty-pdf"}`);
 
     const title = deriveTitle(content, undefined, pdf.name);
     const contentLines = content.split("\n");
@@ -124,7 +124,7 @@ export async function publishPost(formData: FormData) {
     if (imageUpload.error || pdfUpload.error) {
       const uploadedPaths = [!imageUpload.error ? imagePath : null, !pdfUpload.error ? pdfPath : null].filter((path): path is string => Boolean(path));
       if (uploadedPaths.length) await supabase.storage.from("blog-assets").remove(uploadedPaths);
-      redirect(`/admin?error=${publishedSlugs.length ? "batch-partial" : "upload-failed"}`);
+      redirect(`/admin/posts?error=${publishedSlugs.length ? "batch-partial" : "upload-failed"}`);
     }
     const imageUrl = supabase.storage.from("blog-assets").getPublicUrl(imagePath).data.publicUrl;
     const pdfUrl = supabase.storage.from("blog-assets").getPublicUrl(pdfPath).data.publicUrl;
@@ -136,7 +136,7 @@ export async function publishPost(formData: FormData) {
     });
     if (error) {
       await supabase.storage.from("blog-assets").remove([imagePath, pdfPath]);
-      redirect(`/admin?error=${publishedSlugs.length ? "batch-partial" : "publish-failed"}`);
+      redirect(`/admin/posts?error=${publishedSlugs.length ? "batch-partial" : "publish-failed"}`);
     }
     publishedSlugs.push(slug);
     // Invalidate each saved article even if a later item in the batch fails.
@@ -147,8 +147,8 @@ export async function publishPost(formData: FormData) {
   }
   revalidateTag("posts");
   revalidatePath("/blog");
-  if (publishedSlugs.length > 1) redirect(`/admin?success=${publishDate.getTime() > Date.now() ? "batch-scheduled" : "batch-published"}&count=${publishedSlugs.length}`);
-  if (publishDate.getTime() > Date.now()) redirect("/admin?success=scheduled");
+  if (publishedSlugs.length > 1) redirect(`/admin/posts?success=${publishDate.getTime() > Date.now() ? "batch-scheduled" : "batch-published"}&count=${publishedSlugs.length}`);
+  if (publishDate.getTime() > Date.now()) redirect("/admin/posts?success=scheduled");
   redirect(`/blog/${publishedSlugs[0]}`);
 }
 
@@ -167,7 +167,7 @@ export async function deletePost(formData: FormData) {
   const { supabase, user } = await requireAdmin();
 
   const id = String(formData.get("id") || "");
-  if (!id) redirect("/admin?error=delete-failed");
+  if (!id) redirect("/admin/posts?error=delete-failed");
 
   const { data: post, error: lookupError } = await supabase
     .from("posts")
@@ -175,23 +175,23 @@ export async function deletePost(formData: FormData) {
     .eq("id", id)
     .eq("author_id", user.id)
     .single();
-  if (lookupError || !post) redirect("/admin?error=delete-failed");
+  if (lookupError || !post) redirect("/admin/posts?error=delete-failed");
 
   const { error: deleteError } = await supabase.from("posts").delete().eq("id", id).eq("author_id", user.id);
-  if (deleteError) redirect("/admin?error=delete-failed");
+  if (deleteError) redirect("/admin/posts?error=delete-failed");
 
   const assetPaths = [storagePathFromPublicUrl(post.image_url), storagePathFromPublicUrl(post.pdf_url)].filter(
     (path): path is string => Boolean(path)
   );
   if (assetPaths.length) {
     const { error: storageError } = await supabase.storage.from("blog-assets").remove(assetPaths);
-    if (storageError) redirect("/admin?error=delete-assets-failed");
+    if (storageError) redirect("/admin/posts?error=delete-assets-failed");
   }
 
   revalidateTag("posts");
   revalidatePath("/blog");
   revalidatePath(`/blog/${post.slug}`);
-  redirect("/admin?success=deleted");
+  redirect("/admin/posts?success=deleted");
 }
 
 export async function updatePost(_state: { error: string }, formData: FormData): Promise<{ error: string }> {

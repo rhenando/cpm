@@ -5,7 +5,8 @@ import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
 import { Analytics } from "@/components/analytics";
-import { getSiteSettings } from "@/lib/cms";
+import { getSiteSettings, getNavigation } from "@/lib/cms";
+import { SiteChrome } from "@/components/site-chrome";
 import { DEFAULT_SOCIAL_IMAGE, organizationJsonLd, SITE_URL, websiteJsonLd } from "@/lib/seo";
 
 const montserrat = Montserrat({
@@ -55,13 +56,14 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   const settings = await getSiteSettings();
+  const navigation = await getNavigation();
   return (
     <html lang="en">
       <body className={montserrat.variable}>
         <JsonLd data={[organizationJsonLd(settings), websiteJsonLd()]} />
-        <Header settings={settings} />
-        <main>{children}</main>
-        <Footer settings={settings} />
+        <SiteChrome><Header settings={settings} navigation={navigation} /></SiteChrome>
+        <div id="site-content">{children}</div>
+        <SiteChrome><Footer settings={settings} /></SiteChrome>
         <Analytics />
       </body>
     </html>

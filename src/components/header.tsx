@@ -1,13 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { ChevronDown, Mail, Menu, Phone, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { navItems } from "@/data/site";
+import type { NavItem } from "@/data/types";
 import { defaultSiteSettings, type SiteSettings } from "@/data/site-settings";
 
-export function Header({ settings = defaultSiteSettings }: { settings?: SiteSettings }) {
+export function Header({ settings = defaultSiteSettings, navigation = navItems }: { settings?: SiteSettings; navigation?: NavItem[] }) {
   const [open, setOpen] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
 
@@ -44,8 +45,8 @@ export function Header({ settings = defaultSiteSettings }: { settings?: SiteSett
       <div className="container flex h-16 items-center justify-between gap-4 sm:h-20 sm:gap-6">
         <Link href="/" className="flex items-center gap-3" aria-label="Cordova Property home">
           <Image
-            src="/images/optimized/cordova-logo-header.webp"
-            alt="Cordova Property Management"
+            src={settings.headerLogo}
+            alt={settings.siteName}
             width={220}
             height={90}
             priority
@@ -54,7 +55,7 @@ export function Header({ settings = defaultSiteSettings }: { settings?: SiteSett
           />
         </Link>
         <nav className="hidden items-center gap-6 lg:flex">
-          {navItems.map((item) =>
+          {navigation.map((item) =>
             item.children ? (
               <div key={item.href} className="group relative">
                 <button
@@ -101,7 +102,7 @@ export function Header({ settings = defaultSiteSettings }: { settings?: SiteSett
       {open ? (
         <nav className="max-h-[calc(100svh-7rem)] overflow-y-auto overscroll-contain border-t border-[#d3d3d3] bg-white lg:hidden">
           <div className="container grid gap-1 py-4">
-            {navItems.map((item) => (
+            {navigation.map((item) => (
               <div key={item.href}>
                 {item.children ? (
                   <div className="flex items-center justify-between rounded-md px-3 py-3 text-sm font-medium uppercase tracking-wide text-[#191c33]">

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
 import { mapPost } from "@/lib/posts";
@@ -20,7 +20,7 @@ export default async function EditPostPage({ params, searchParams }: {
     <main className="bg-[#f1f0f3] py-14 text-[#191c33]">
       <div className="container max-w-4xl">
         <div className="flex flex-wrap justify-between gap-4 text-sm font-bold">
-          <Link href="/admin">← Back to articles</Link>
+          <Link href="/admin/posts">← Back to articles</Link>
           <Link href={`/admin/preview/${id}`} target="_blank" rel="noreferrer">Preview saved article ↗</Link>
         </div>
         <h1 className="mt-8 text-4xl font-extrabold">Edit article</h1>

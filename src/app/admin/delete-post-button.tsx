@@ -1,5 +1,6 @@
 "use client";
 
+import { FormLoadingOverlay } from "@/components/form-loading-overlay";
 import { useRef } from "react";
 import { useFormStatus } from "react-dom";
 import { AlertTriangle, Trash2, X } from "lucide-react";
@@ -59,7 +60,7 @@ export function DeletePostButton({ id, title }: { id: string; title: string }) {
             <span className="font-bold text-[#242424]">{title}</span> and its uploaded files will be permanently removed. This action cannot be undone.
           </p>
 
-          <form action={deletePost} className="mt-7 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+          <form action={deletePost} className="mt-7 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end"><FormLoadingOverlay label="Deleting article..." />
             <input type="hidden" name="id" value={id} />
             <button
               type="button"

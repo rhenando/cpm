@@ -1,5 +1,6 @@
 "use client";
 
+import { FormLoadingOverlay } from "@/components/form-loading-overlay";
 import Image from "next/image";
 import { useActionState, useEffect, useState } from "react";
 import { updatePost } from "./actions";
@@ -19,7 +20,7 @@ export function EditPostForm({ post }: { post: EditablePost }) {
   }, [imageFile, post.image]);
   const inputClass = "w-full border border-[#d3d3d3] bg-white px-4 py-3 font-normal outline-none focus:border-[#bd8f13] focus:ring-2 focus:ring-[#bd8f13]/20";
   return (
-    <form action={action} className="grid gap-7">
+    <form action={action} className="grid gap-7"><FormLoadingOverlay label="Saving changes..." />
       <input type="hidden" name="id" value={post.id} />
       <input type="hidden" name="updatedAt" value={post.updatedAt} />
       {state.error ? <p role="alert" className="border border-red-200 bg-red-50 p-4 text-sm text-red-800">{state.error}</p> : null}

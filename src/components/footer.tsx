@@ -1,5 +1,5 @@
 ﻿import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { Facebook, Instagram, Linkedin, Mail, Phone, Youtube } from "lucide-react";
 import { ButtonLink } from "./button-link";
 import { defaultSiteSettings, type SiteSettings } from "@/data/site-settings";
@@ -12,16 +12,16 @@ export function Footer({ settings = defaultSiteSettings }: { settings?: SiteSett
           <h2 className="max-w-2xl text-2xl font-extrabold leading-tight md:text-3xl">
             {settings.footerHeading}
           </h2>
-          <ButtonLink href="/contact" variant="light" className="shrink-0">
-            Contact us
+          <ButtonLink href={settings.footerButtonHref} variant="light" className="shrink-0">
+            {settings.footerButtonLabel}
           </ButtonLink>
         </div>
       </div>
       <div className="container grid gap-9 py-10 md:grid-cols-[1.1fr_1.2fr_1fr] md:py-12">
         <div>
           <Image
-            src="/images/optimized/cordova-logo-footer.webp"
-            alt="Cordova Property Management Dubai"
+            src={settings.footerLogo}
+            alt={settings.siteName}
             width={220}
             height={90}
             unoptimized
@@ -32,7 +32,7 @@ export function Footer({ settings = defaultSiteSettings }: { settings?: SiteSett
           </p>
         </div>
         <address className="not-italic text-sm leading-7 text-white/75">
-          <strong className="block text-base text-white">Cordova Property Management</strong>
+          <strong className="block text-base text-white">{settings.siteName}</strong>
           {settings.address}
           <a className="mt-4 flex items-start gap-2 text-white" href={`tel:${settings.phone.replace(/[^+\d]/g, "")}`}>
             <Phone className="mt-1 shrink-0" size={16} aria-hidden />
@@ -72,7 +72,7 @@ export function Footer({ settings = defaultSiteSettings }: { settings?: SiteSett
                 href: settings.instagram,
                 label: "Instagram"
               }
-            ].map(({ icon: Icon, href, label }) => (
+            ].filter(item => item.href).map(({ icon: Icon, href, label }) => (
               <a
                 key={label}
                 href={href}
@@ -92,7 +92,7 @@ export function Footer({ settings = defaultSiteSettings }: { settings?: SiteSett
         </div>
       </div>
       <div className="border-t border-white/10 py-4 text-center text-xs text-white/55">
-        Copyright 2026 Cordova Property Management
+        {settings.footerCopyright}
       </div>
     </footer>
   );

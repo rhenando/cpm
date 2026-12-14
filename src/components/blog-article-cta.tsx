@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { Mail, Phone } from "lucide-react";
 import type { SiteSettings } from "@/data/site-settings";
 

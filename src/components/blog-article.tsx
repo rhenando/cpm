@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { BlogArticleCta } from "@/components/blog-article-cta";
 import { DocContent } from "@/components/doc-content";
 import type { SiteSettings } from "@/data/site-settings";

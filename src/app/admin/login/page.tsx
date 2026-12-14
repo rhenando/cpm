@@ -1,3 +1,4 @@
+import { FormLoadingOverlay } from "@/components/form-loading-overlay";
 import { redirect } from "next/navigation";
 import { login } from "../actions";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
@@ -25,11 +26,11 @@ export default async function AdminLoginPage({ searchParams }: { searchParams: P
     <main className="flex min-h-[calc(100svh-7rem)] items-center bg-[#f1f0f3] py-16">
       <div className="container">
         <div className="mx-auto max-w-md border-t-2 border-[#bd8f13] bg-[#191c33] p-7 text-white shadow-2xl shadow-[#191c33]/20 sm:p-10">
-          <p className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#bd8f13]">Cordova publishing</p>
+          <p className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#bd8f13]">Cordova Property Management</p>
           <h1 className="mt-4 text-3xl font-extrabold">Admin sign in</h1>
           <p className="mt-3 text-sm leading-6 text-white/60">Authorized team members only.</p>
           {errorMessage ? <p className="mt-5 border border-red-300/30 bg-red-950/30 px-4 py-3 text-sm text-red-100">{errorMessage}</p> : null}
-          <form action={login} className="mt-7 grid gap-5">
+          <form action={login} className="mt-7 grid gap-5"><FormLoadingOverlay label="Signing in..." />
             <label className="grid gap-2 text-xs font-bold uppercase tracking-wider text-white/70">
               Email address
               <input name="email" type="email" required autoComplete="email" className="min-h-12 bg-white px-4 text-base font-normal normal-case tracking-normal text-[#191c33] outline-none focus:ring-2 focus:ring-[#bd8f13]" />

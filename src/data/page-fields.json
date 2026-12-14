@@ -1,0 +1,1724 @@
+{
+  "home": [
+    {
+      "id": "field_1",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/dubai-property-hero.webp"
+    },
+    {
+      "id": "field_2",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Dubai skyline and luxury property"
+    },
+    {
+      "id": "field_3",
+      "label": "Cordova Property Management",
+      "kind": "text",
+      "value": "Cordova Property Management"
+    },
+    {
+      "id": "field_4",
+      "label": "Property Management Dubai",
+      "kind": "text",
+      "value": "Property Management Dubai"
+    },
+    {
+      "id": "field_5",
+      "label": "Whether you own a luxury property in Dubai, or you're looking for a long-te",
+      "kind": "text",
+      "value": "Whether you own a luxury property in Dubai, or you're looking for a long-term or short-term lease, our dedicated team are on hand to help. Explore our comprehensive list of services and discover why Cordova Properties is the preferred choice for property management in Dubai."
+    },
+    {
+      "id": "field_6",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/contact"
+    },
+    {
+      "id": "field_7",
+      "label": "Download brochure",
+      "kind": "text",
+      "value": "Download brochure"
+    },
+    {
+      "id": "field_8",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/property-management"
+    },
+    {
+      "id": "field_9",
+      "label": "Explore services",
+      "kind": "text",
+      "value": "Explore services"
+    },
+    {
+      "id": "field_10",
+      "label": "Expert care",
+      "kind": "text",
+      "value": "Expert care"
+    },
+    {
+      "id": "field_11",
+      "label": "Expert Property Management Dubai",
+      "kind": "text",
+      "value": "Expert Property Management Dubai"
+    },
+    {
+      "id": "field_12",
+      "label": "As one of Dubai's leading property management companies, Cordova Properties",
+      "kind": "text",
+      "value": "As one of Dubai's leading property management companies, Cordova Properties has built up a strong reputation for providing an exemplary service, both for tenants and property owners."
+    },
+    {
+      "id": "field_13",
+      "label": "We ensure occupants of luxury properties are well taken care of, and we pro",
+      "kind": "text",
+      "value": "We ensure occupants of luxury properties are well taken care of, and we provide extra peace of mind to landlords by safeguarding their investments. Whether you own a luxury property in Dubai, or you're looking for a long-term or short-term lease, our dedicated team are on hand to help. Explore our comprehensive list of services and discover why Cordova Properties is the preferred choice for property management in Dubai."
+    },
+    {
+      "id": "field_14",
+      "label": "Safeguard value",
+      "kind": "text",
+      "value": "Safeguard value"
+    },
+    {
+      "id": "field_15",
+      "label": "Documented handovers",
+      "kind": "text",
+      "value": "Documented handovers"
+    },
+    {
+      "id": "field_16",
+      "label": "Maintenance coordination",
+      "kind": "text",
+      "value": "Maintenance coordination"
+    },
+    {
+      "id": "field_17",
+      "label": "Dubai market focus",
+      "kind": "text",
+      "value": "Dubai market focus"
+    },
+    {
+      "id": "field_18",
+      "label": "Reach out to us and one of our agents will contact you",
+      "kind": "text",
+      "value": "Reach out to us and one of our agents will contact you"
+    },
+    {
+      "id": "field_19",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/modern-living-room-960.webp"
+    },
+    {
+      "id": "field_20",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Modern lounge with a curved sofa and floor-to-ceiling windows"
+    },
+    {
+      "id": "field_21",
+      "label": "Why Cordova",
+      "kind": "text",
+      "value": "Why Cordova"
+    },
+    {
+      "id": "field_22",
+      "label": "Why You Need Property Management",
+      "kind": "text",
+      "value": "Why You Need Property Management"
+    },
+    {
+      "id": "field_23",
+      "label": "Your property could be equipped with all the finest amenities, but tenants ",
+      "kind": "text",
+      "value": "Your property could be equipped with all the finest amenities, but tenants of high-end properties can be demanding, and legal compliance can be difficult to navigate. Luxury properties require professional management. That's where we come in."
+    },
+    {
+      "id": "field_24",
+      "label": "Partnering with Cordova Properties means entrusting your investment to a re",
+      "kind": "text",
+      "value": "Partnering with Cordova Properties means entrusting your investment to a reliable and professional Dubai-based property management company dedicated to your success. We handle the tenants, the maintenance, the finances, and the legalities, while you enjoy the benefits of a well-managed and profitable property."
+    },
+    {
+      "id": "field_25",
+      "label": "For expert property management in Dubai contact the team today.",
+      "kind": "text",
+      "value": "For expert property management in Dubai contact the team today."
+    },
+    {
+      "id": "field_26",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/about-cordova-property-management"
+    },
+    {
+      "id": "field_27",
+      "label": "About Cordova Property Management",
+      "kind": "text",
+      "value": "About Cordova Property Management"
+    },
+    {
+      "id": "field_28",
+      "label": "Services",
+      "kind": "text",
+      "value": "Services"
+    },
+    {
+      "id": "field_29",
+      "label": "Our property management services in Dubai",
+      "kind": "text",
+      "value": "Our property management services in Dubai"
+    },
+    {
+      "id": "field_30",
+      "label": "Every property is unique, and every customer is different. With this in min",
+      "kind": "text",
+      "value": "Every property is unique, and every customer is different. With this in mind, we offer a range of property management services designed to meet the diverse needs of our discerning clientele."
+    },
+    {
+      "id": "field_31",
+      "label": "Our Basic Package includes all essential services, including tenant screeni",
+      "kind": "text",
+      "value": "Our Basic Package includes all essential services, including tenant screening, rent collection, routine maintenance, marketing, inspections, and 24/7 emergency support. This package is ideal for residential property owners looking for efficient and reliable management solutions. For those seeking a more comprehensive approach, our Premium Package offers an extended list of bespoke services, ensuring your property not only retains its value but thrives."
+    },
+    {
+      "id": "field_32",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/property-management"
+    },
+    {
+      "id": "field_33",
+      "label": "Explore property management",
+      "kind": "text",
+      "value": "Explore property management"
+    },
+    {
+      "id": "field_34",
+      "label": "Image",
+      "kind": "image",
+      "value": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85"
+    },
+    {
+      "id": "field_35",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Professional property management in Dubai"
+    },
+    {
+      "id": "field_36",
+      "label": "Client testimonials",
+      "kind": "text",
+      "value": "Client testimonials"
+    },
+    {
+      "id": "field_37",
+      "label": "Trusted by Dubai property owners",
+      "kind": "text",
+      "value": "Trusted by Dubai property owners"
+    },
+    {
+      "id": "field_38",
+      "label": "Amina Fattal",
+      "kind": "text",
+      "value": "Amina Fattal"
+    },
+    {
+      "id": "field_39",
+      "label": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fi",
+      "kind": "image",
+      "value": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "id": "field_40",
+      "label": "I had an excellent experience with Cordova Property Management and would hi",
+      "kind": "text",
+      "value": "I had an excellent experience with Cordova Property Management and would highly recommend their services."
+    },
+    {
+      "id": "field_41",
+      "label": "William and the team supported us throughout the entire process and made ev",
+      "kind": "text",
+      "value": "William and the team supported us throughout the entire process and made everything smooth and easy from start to finish. They were professional, responsive and always available whenever we needed assistance."
+    },
+    {
+      "id": "field_42",
+      "label": "What impressed us most was the preparation of the villa before our move-in ",
+      "kind": "text",
+      "value": "What impressed us most was the preparation of the villa before our move-in and the handover itself. Everything was handled with great attention to detail, and the property was perfectly prepared and ready for us. The handover was extremely well organized, clear and stress-free."
+    },
+    {
+      "id": "field_43",
+      "label": "It is rare to find a property management team that genuinely takes ownershi",
+      "kind": "text",
+      "value": "It is rare to find a property management team that genuinely takes ownership and makes sure everything is properly taken care of. We really appreciated the level of service and support we received and would happily recommend Cordova Property Management and William to anyone looking for a reliable and professional property management company."
+    },
+    {
+      "id": "field_44",
+      "label": "Thank you William and the team for making our move-in such a positive exper",
+      "kind": "text",
+      "value": "Thank you William and the team for making our move-in such a positive experience!"
+    },
+    {
+      "id": "field_45",
+      "label": "Yves M, Dubai Property Owner",
+      "kind": "text",
+      "value": "Yves M, Dubai Property Owner"
+    },
+    {
+      "id": "field_46",
+      "label": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fi",
+      "kind": "image",
+      "value": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "id": "field_47",
+      "label": "\"You fully deserve it.\"",
+      "kind": "text",
+      "value": "\"You fully deserve it.\""
+    },
+    {
+      "id": "field_48",
+      "label": "In my 20 years in Dubai and dealing with tens of agents, you have been the ",
+      "kind": "text",
+      "value": "In my 20 years in Dubai and dealing with tens of agents, you have been the best by far. Very professional, very conscientious, and very knowledgeable. Congratulations and I wish you the best of luck."
+    },
+    {
+      "id": "field_49",
+      "label": "They offer great property management Dubai\"",
+      "kind": "text",
+      "value": "They offer great property management Dubai\""
+    },
+    {
+      "id": "field_50",
+      "label": "Katey and Jon M, Dubai Property Owner",
+      "kind": "text",
+      "value": "Katey and Jon M, Dubai Property Owner"
+    },
+    {
+      "id": "field_51",
+      "label": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fi",
+      "kind": "image",
+      "value": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "id": "field_52",
+      "label": "\"The entire process of working with Cordova Properties has been nothing sho",
+      "kind": "text",
+      "value": "\"The entire process of working with Cordova Properties has been nothing short of exceptional. They quickly secured us some great tenants at a good market rate, and the tenants have stayed in our property much longer than expected as a result of the fantastic service they receive from Cordova."
+    },
+    {
+      "id": "field_53",
+      "label": "Yehia Elamsy",
+      "kind": "text",
+      "value": "Yehia Elamsy"
+    },
+    {
+      "id": "field_54",
+      "label": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2071&au",
+      "kind": "image",
+      "value": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2071&auto=format&fit=crop"
+    },
+    {
+      "id": "field_55",
+      "label": "I have 4 properties with Cordova and the way they mange the properties are ",
+      "kind": "text",
+      "value": "I have 4 properties with Cordova and the way they mange the properties are beyond expectations as I have been with more than property management before but this company with their management lead by Lesty is it more than you expected from renting, snagging, handover to new tenants as well the neatness during the handover.."
+    },
+    {
+      "id": "field_56",
+      "label": "Thus, I would like to express my sincere gratitude for the exceptional serv",
+      "kind": "text",
+      "value": "Thus, I would like to express my sincere gratitude for the exceptional service you and your team provide in managing my properties. Your commitment to maintaining the property at such a high standard is truly appreciated."
+    },
+    {
+      "id": "field_57",
+      "label": "From the seamless handling of repairs and maintenance to your prompt and pr",
+      "kind": "text",
+      "value": "From the seamless handling of repairs and maintenance to your prompt and professional communication, you make living here a worry-free experience. It's evident that you take great care in ensuring that all residents are comfortable and that the property remains in top condition. This level of dedication is rare and does not go unnoticed."
+    },
+    {
+      "id": "field_58",
+      "label": "News",
+      "kind": "text",
+      "value": "News"
+    },
+    {
+      "id": "field_59",
+      "label": "Dubai real estate insights",
+      "kind": "text",
+      "value": "Dubai real estate insights"
+    },
+    {
+      "id": "field_60",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/blog"
+    },
+    {
+      "id": "field_61",
+      "label": "Read news",
+      "kind": "text",
+      "value": "Read news"
+    },
+    {
+      "id": "field_62",
+      "label": "Insight",
+      "kind": "text",
+      "value": "Insight"
+    },
+    {
+      "id": "service_1",
+      "label": "Service checklist: Tenant screening and onboarding",
+      "kind": "text",
+      "value": "Tenant screening and onboarding"
+    },
+    {
+      "id": "service_2",
+      "label": "Service checklist: Rent collection and renewal support",
+      "kind": "text",
+      "value": "Rent collection and renewal support"
+    },
+    {
+      "id": "service_3",
+      "label": "Service checklist: Routine inspections and reporting",
+      "kind": "text",
+      "value": "Routine inspections and reporting"
+    },
+    {
+      "id": "service_4",
+      "label": "Service checklist: Maintenance coordination",
+      "kind": "text",
+      "value": "Maintenance coordination"
+    },
+    {
+      "id": "service_5",
+      "label": "Service checklist: Property marketing and listing",
+      "kind": "text",
+      "value": "Property marketing and listing"
+    },
+    {
+      "id": "service_6",
+      "label": "Service checklist: 24/7 emergency support",
+      "kind": "text",
+      "value": "24/7 emergency support"
+    },
+    {
+      "id": "service_7",
+      "label": "Service checklist: Snagging inspection",
+      "kind": "text",
+      "value": "Snagging inspection"
+    },
+    {
+      "id": "service_8",
+      "label": "Service checklist: Holiday home readiness",
+      "kind": "text",
+      "value": "Holiday home readiness"
+    }
+  ],
+  "property-management": [
+    {
+      "id": "field_1",
+      "label": "Tenant & lease management",
+      "kind": "text",
+      "value": "Tenant & lease management"
+    },
+    {
+      "id": "field_2",
+      "label": "From careful screening and compliant contracts to renewals and move-out coo",
+      "kind": "text",
+      "value": "From careful screening and compliant contracts to renewals and move-out coordination, every tenancy is handled with precision."
+    },
+    {
+      "id": "field_3",
+      "label": "Property care & maintenance",
+      "kind": "text",
+      "value": "Property care & maintenance"
+    },
+    {
+      "id": "field_4",
+      "label": "Trusted contractors, proactive inspections and responsive maintenance prese",
+      "kind": "text",
+      "value": "Trusted contractors, proactive inspections and responsive maintenance preserve the finish, comfort and value of your residence."
+    },
+    {
+      "id": "field_5",
+      "label": "Financial oversight",
+      "kind": "text",
+      "value": "Financial oversight"
+    },
+    {
+      "id": "field_6",
+      "label": "Clear rent collection, expense monitoring and concise reporting keep you in",
+      "kind": "text",
+      "value": "Clear rent collection, expense monitoring and concise reporting keep you informed wherever in the world you are."
+    },
+    {
+      "id": "field_7",
+      "label": "Dedicated property manager",
+      "kind": "text",
+      "value": "Dedicated property manager"
+    },
+    {
+      "id": "field_8",
+      "label": "Tenant screening and onboarding",
+      "kind": "text",
+      "value": "Tenant screening and onboarding"
+    },
+    {
+      "id": "field_9",
+      "label": "Rent collection and renewals",
+      "kind": "text",
+      "value": "Rent collection and renewals"
+    },
+    {
+      "id": "field_10",
+      "label": "Routine inspections with reporting",
+      "kind": "text",
+      "value": "Routine inspections with reporting"
+    },
+    {
+      "id": "field_11",
+      "label": "Maintenance and vendor coordination",
+      "kind": "text",
+      "value": "Maintenance and vendor coordination"
+    },
+    {
+      "id": "field_12",
+      "label": "24/7 emergency assistance",
+      "kind": "text",
+      "value": "24/7 emergency assistance"
+    },
+    {
+      "id": "field_13",
+      "label": "Expertise and Experience",
+      "kind": "text",
+      "value": "Expertise and Experience"
+    },
+    {
+      "id": "field_14",
+      "label": "We understand the intricacies of the Dubai real estate market and leverage ",
+      "kind": "text",
+      "value": "We understand the intricacies of the Dubai real estate market and leverage this expertise to maximise your propertyâ€™s potentialâ€”which is why Cordova stands out among property management companies in Dubai."
+    },
+    {
+      "id": "field_15",
+      "label": "Time-Saving",
+      "kind": "text",
+      "value": "Time-Saving"
+    },
+    {
+      "id": "field_16",
+      "label": "Managing a property requires significant time and effort. From tenant queri",
+      "kind": "text",
+      "value": "Managing a property requires significant time and effort. From tenant queries to maintenance oversight, our property managers take care of the demands so you can focus on your life or business."
+    },
+    {
+      "id": "field_17",
+      "label": "Tenant Management",
+      "kind": "text",
+      "value": "Tenant Management"
+    },
+    {
+      "id": "field_18",
+      "label": "We help your property attract and retain quality tenants. Thorough screenin",
+      "kind": "text",
+      "value": "We help your property attract and retain quality tenants. Thorough screening minimises risk, while responsive tenant support encourages satisfaction and long-term occupancy."
+    },
+    {
+      "id": "field_19",
+      "label": "Financial Management",
+      "kind": "text",
+      "value": "Financial Management"
+    },
+    {
+      "id": "field_20",
+      "label": "From rent collection to maintenance expenses, detailed financial reporting ",
+      "kind": "text",
+      "value": "From rent collection to maintenance expenses, detailed financial reporting keeps you informed. Efficient oversight helps maximise returns and minimise unnecessary costs."
+    },
+    {
+      "id": "field_21",
+      "label": "Maintenance and Repairs",
+      "kind": "text",
+      "value": "Maintenance and Repairs"
+    },
+    {
+      "id": "field_22",
+      "label": "We organise regular maintenance and handle repairs promptly, keeping your p",
+      "kind": "text",
+      "value": "We organise regular maintenance and handle repairs promptly, keeping your property pristine and ensuring your investment retains an air of luxury for its tenants."
+    },
+    {
+      "id": "field_23",
+      "label": "Legal Compliance",
+      "kind": "text",
+      "value": "Legal Compliance"
+    },
+    {
+      "id": "field_24",
+      "label": "Our team stays current with evolving regulations and local requirements, he",
+      "kind": "text",
+      "value": "Our team stays current with evolving regulations and local requirements, helping your property remain compliant and protecting you from potential legal issues."
+    },
+    {
+      "id": "field_25",
+      "label": "Market Insights",
+      "kind": "text",
+      "value": "Market Insights"
+    },
+    {
+      "id": "field_26",
+      "label": "Our understanding of Dubai real estate informs strategic advice on rental p",
+      "kind": "text",
+      "value": "Our understanding of Dubai real estate informs strategic advice on rental pricing, market trends and investment opportunities, helping you make confident decisions."
+    },
+    {
+      "id": "field_27",
+      "label": "Personal Property Manager",
+      "kind": "text",
+      "value": "Personal Property Manager"
+    },
+    {
+      "id": "field_28",
+      "label": "Marketing of Property",
+      "kind": "text",
+      "value": "Marketing of Property"
+    },
+    {
+      "id": "field_29",
+      "label": "Finding Tenant",
+      "kind": "text",
+      "value": "Finding Tenant"
+    },
+    {
+      "id": "field_30",
+      "label": "Deposit hold and release upon approval",
+      "kind": "text",
+      "value": "Deposit hold and release upon approval"
+    },
+    {
+      "id": "field_31",
+      "label": "Key handover and tenant move-in",
+      "kind": "text",
+      "value": "Key handover and tenant move-in"
+    },
+    {
+      "id": "field_32",
+      "label": "Banking rent cheques into the ownerâ€™s account",
+      "kind": "text",
+      "value": "Banking rent cheques into the ownerâ€™s account"
+    },
+    {
+      "id": "field_33",
+      "label": "Renewal of Tenancy Contract",
+      "kind": "text",
+      "value": "Renewal of Tenancy Contract"
+    },
+    {
+      "id": "field_34",
+      "label": "Checking RERA calculator for rent increase",
+      "kind": "text",
+      "value": "Checking RERA calculator for rent increase"
+    },
+    {
+      "id": "field_35",
+      "label": "Re-market when the property becomes vacant",
+      "kind": "text",
+      "value": "Re-market when the property becomes vacant"
+    },
+    {
+      "id": "field_36",
+      "label": "Personal Property Manager",
+      "kind": "text",
+      "value": "Personal Property Manager"
+    },
+    {
+      "id": "field_37",
+      "label": "Marketing of Property",
+      "kind": "text",
+      "value": "Marketing of Property"
+    },
+    {
+      "id": "field_38",
+      "label": "Finding Tenant",
+      "kind": "text",
+      "value": "Finding Tenant"
+    },
+    {
+      "id": "field_39",
+      "label": "Key Holding",
+      "kind": "text",
+      "value": "Key Holding"
+    },
+    {
+      "id": "field_40",
+      "label": "Deposit hold and release upon approval",
+      "kind": "text",
+      "value": "Deposit hold and release upon approval"
+    },
+    {
+      "id": "field_41",
+      "label": "DEWA Connection Assistance",
+      "kind": "text",
+      "value": "DEWA Connection Assistance"
+    },
+    {
+      "id": "field_42",
+      "label": "Ejari Registration Assistance",
+      "kind": "text",
+      "value": "Ejari Registration Assistance"
+    },
+    {
+      "id": "field_43",
+      "label": "Key handover to tenant",
+      "kind": "text",
+      "value": "Key handover to tenant"
+    },
+    {
+      "id": "field_44",
+      "label": "Banking rent cheques into the ownerâ€™s account",
+      "kind": "text",
+      "value": "Banking rent cheques into the ownerâ€™s account"
+    },
+    {
+      "id": "field_45",
+      "label": "Onboarding Inspection, Move-In Inspection, Bi-Annual Inspection & Moved-Out",
+      "kind": "text",
+      "value": "Onboarding Inspection, Move-In Inspection, Bi-Annual Inspection & Moved-Out Inspection"
+    },
+    {
+      "id": "field_46",
+      "label": "Renewal of Tenancy Contract",
+      "kind": "text",
+      "value": "Renewal of Tenancy Contract"
+    },
+    {
+      "id": "field_47",
+      "label": "Checking RERA calculator for rent increase",
+      "kind": "text",
+      "value": "Checking RERA calculator for rent increase"
+    },
+    {
+      "id": "field_48",
+      "label": "Re-market when the property becomes vacant",
+      "kind": "text",
+      "value": "Re-market when the property becomes vacant"
+    },
+    {
+      "id": "field_49",
+      "label": "Snag reporting for off-plan properties directly with the developer",
+      "kind": "text",
+      "value": "Snag reporting for off-plan properties directly with the developer"
+    },
+    {
+      "id": "field_50",
+      "label": "Payments to third-party vendors (Mollak/service charges etc.)",
+      "kind": "text",
+      "value": "Payments to third-party vendors (Mollak/service charges etc.)"
+    },
+    {
+      "id": "field_51",
+      "label": "Coordination with facility management teams in buildings and communities",
+      "kind": "text",
+      "value": "Coordination with facility management teams in buildings and communities"
+    },
+    {
+      "id": "field_52",
+      "label": "Detailed property inspections with photographs",
+      "kind": "text",
+      "value": "Detailed property inspections with photographs"
+    },
+    {
+      "id": "field_53",
+      "label": "Pre-inspection, move-in, move-out and mid-tenancy inspections",
+      "kind": "text",
+      "value": "Pre-inspection, move-in, move-out and mid-tenancy inspections"
+    },
+    {
+      "id": "field_54",
+      "label": "Manage security deposit reimbursement",
+      "kind": "text",
+      "value": "Manage security deposit reimbursement"
+    },
+    {
+      "id": "field_55",
+      "label": "Tenant Management",
+      "kind": "text",
+      "value": "Tenant Management"
+    },
+    {
+      "id": "field_56",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/dubai-property-hero.webp"
+    },
+    {
+      "id": "field_57",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Luxury Dubai residence managed by Cordova"
+    },
+    {
+      "id": "field_58",
+      "label": "Private property care, Dubai",
+      "kind": "text",
+      "value": "Private property care, Dubai"
+    },
+    {
+      "id": "field_59",
+      "label": "Your property,",
+      "kind": "text",
+      "value": "Your property,"
+    },
+    {
+      "id": "field_60",
+      "label": "beautifully managed.",
+      "kind": "text",
+      "value": "beautifully managed."
+    },
+    {
+      "id": "field_61",
+      "label": "Discreet, end-to-end management for Dubai property owners who expect except",
+      "kind": "text",
+      "value": "Discreet, end-to-end management for Dubai property owners who expect exceptional care, complete clarity and lasting value."
+    },
+    {
+      "id": "field_62",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "#consultation"
+    },
+    {
+      "id": "field_63",
+      "label": "Arrange a consultation",
+      "kind": "text",
+      "value": "Arrange a consultation"
+    },
+    {
+      "id": "field_64",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "#services"
+    },
+    {
+      "id": "field_65",
+      "label": "Explore our service",
+      "kind": "text",
+      "value": "Explore our service"
+    },
+    {
+      "id": "field_66",
+      "label": "The Cordova standard",
+      "kind": "text",
+      "value": "The Cordova standard"
+    },
+    {
+      "id": "field_67",
+      "label": "Ownership without the",
+      "kind": "text",
+      "value": "Ownership without the"
+    },
+    {
+      "id": "field_68",
+      "label": "everyday demands.",
+      "kind": "text",
+      "value": "everyday demands."
+    },
+    {
+      "id": "field_69",
+      "label": "A remarkable property deserves remarkable stewardship. Cordova acts as your",
+      "kind": "text",
+      "value": "A remarkable property deserves remarkable stewardship. Cordova acts as your eyes, ears and trusted representative on the groundâ€”protecting your asset while creating a polished experience for every tenant."
+    },
+    {
+      "id": "field_70",
+      "label": "Our approach is personal, proactive and transparent. You remain informed an",
+      "kind": "text",
+      "value": "Our approach is personal, proactive and transparent. You remain informed and in control, while our specialists take care of the details."
+    },
+    {
+      "id": "field_71",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/about-cordova-property-management"
+    },
+    {
+      "id": "field_72",
+      "label": "Discover Cordova",
+      "kind": "text",
+      "value": "Discover Cordova"
+    },
+    {
+      "id": "field_73",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/relaxing-with-dubai-skyline.webp"
+    },
+    {
+      "id": "field_74",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Man relaxing at home with views of the Dubai skyline"
+    },
+    {
+      "id": "field_75",
+      "label": "Why choose Cordova?",
+      "kind": "text",
+      "value": "Why choose Cordova?"
+    },
+    {
+      "id": "field_76",
+      "label": "Comprehensive management for",
+      "kind": "text",
+      "value": "Comprehensive management for"
+    },
+    {
+      "id": "field_77",
+      "label": "luxury real estate.",
+      "kind": "text",
+      "value": "luxury real estate."
+    },
+    {
+      "id": "field_78",
+      "label": "A complete service shaped around the realities of owning and leasing premiu",
+      "kind": "text",
+      "value": "A complete service shaped around the realities of owning and leasing premium property in Dubai."
+    },
+    {
+      "id": "field_79",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "#packages"
+    },
+    {
+      "id": "field_80",
+      "label": "View management packages",
+      "kind": "text",
+      "value": "View management packages"
+    },
+    {
+      "id": "field_81",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/contact"
+    },
+    {
+      "id": "field_82",
+      "label": "Get our guide for Dubai landlords",
+      "kind": "text",
+      "value": "Get our guide for Dubai landlords"
+    },
+    {
+      "id": "field_83",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/contact"
+    },
+    {
+      "id": "field_84",
+      "label": "Get our checklist for Dubai tenants",
+      "kind": "text",
+      "value": "Get our checklist for Dubai tenants"
+    },
+    {
+      "id": "field_85",
+      "label": "Why you need property management",
+      "kind": "text",
+      "value": "Why you need property management"
+    },
+    {
+      "id": "field_86",
+      "label": "See how our dedicated team supports you.",
+      "kind": "text",
+      "value": "See how our dedicated team supports you."
+    },
+    {
+      "id": "field_87",
+      "label": "Watch our informative property management video for an introduction to the ",
+      "kind": "text",
+      "value": "Watch our informative property management video for an introduction to the main services our specialists provide."
+    },
+    {
+      "id": "field_88",
+      "label": "Expert Property Management Dubai Â· Cordova PM",
+      "kind": "text",
+      "value": "Expert Property Management Dubai Â· Cordova PM"
+    },
+    {
+      "id": "field_89",
+      "label": "Image",
+      "kind": "image",
+      "value": "https://www.youtube-nocookie.com/embed/gqZaS0-rPZc?rel=0&modestbranding=1"
+    },
+    {
+      "id": "field_90",
+      "label": "End-to-end management",
+      "kind": "text",
+      "value": "End-to-end management"
+    },
+    {
+      "id": "field_91",
+      "label": "Every detail, handled with intention.",
+      "kind": "text",
+      "value": "Every detail, handled with intention."
+    },
+    {
+      "id": "field_92",
+      "label": "A considered service designed around your property, your priorities and the",
+      "kind": "text",
+      "value": "A considered service designed around your property, your priorities and the standards your investment deserves."
+    },
+    {
+      "id": "field_93",
+      "label": "Our Property Management Services",
+      "kind": "text",
+      "value": "Our Property Management Services"
+    },
+    {
+      "id": "field_94",
+      "label": "Basic Package",
+      "kind": "text",
+      "value": "Basic Package"
+    },
+    {
+      "id": "field_95",
+      "label": "Premium Package",
+      "kind": "text",
+      "value": "Premium Package"
+    },
+    {
+      "id": "field_96",
+      "label": "of annual rent",
+      "kind": "text",
+      "value": "of annual rent"
+    },
+    {
+      "id": "field_97",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "#consultation"
+    },
+    {
+      "id": "field_98",
+      "label": "Enquire about this package",
+      "kind": "text",
+      "value": "Enquire about this package"
+    },
+    {
+      "id": "field_99",
+      "label": "Request a brochure and join our mailing list to keep up to date with the pr",
+      "kind": "text",
+      "value": "Request a brochure and join our mailing list to keep up to date with the property market in Dubai."
+    },
+    {
+      "id": "field_100",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "#consultation"
+    },
+    {
+      "id": "field_101",
+      "label": "Request a brochure",
+      "kind": "text",
+      "value": "Request a brochure"
+    },
+    {
+      "id": "field_102",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/dubai-property-hero.webp"
+    },
+    {
+      "id": "field_103",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Dubai skyline viewed from a luxury residence"
+    },
+    {
+      "id": "field_104",
+      "label": "Included as standard",
+      "kind": "text",
+      "value": "Included as standard"
+    },
+    {
+      "id": "field_105",
+      "label": "Confidence at every stage.",
+      "kind": "text",
+      "value": "Confidence at every stage."
+    },
+    {
+      "id": "field_106",
+      "label": "From the first handover to the final inspection, our team provides consiste",
+      "kind": "text",
+      "value": "From the first handover to the final inspection, our team provides consistent oversight and a single point of contact."
+    },
+    {
+      "id": "field_107",
+      "label": "Bespoke support can be tailored to the residence, landlord and tenancy.",
+      "kind": "text",
+      "value": "Bespoke support can be tailored to the residence, landlord and tenancy."
+    },
+    {
+      "id": "field_108",
+      "label": "Contact us",
+      "kind": "text",
+      "value": "Contact us"
+    },
+    {
+      "id": "field_109",
+      "label": "How can our property management team help you?",
+      "kind": "text",
+      "value": "How can our property management team help you?"
+    },
+    {
+      "id": "field_110",
+      "label": "Tell us a little about your residence and priorities. A Cordova specialist ",
+      "kind": "text",
+      "value": "Tell us a little about your residence and priorities. A Cordova specialist will be in touch to discuss a tailored management approach."
+    },
+    {
+      "id": "field_111",
+      "label": "Discreet Â· Responsive Â· Personal",
+      "kind": "text",
+      "value": "Discreet Â· Responsive Â· Personal"
+    },
+    {
+      "id": "field_112",
+      "label": "Request a consultation",
+      "kind": "text",
+      "value": "Request a consultation"
+    }
+  ],
+  "about-cordova-property-management": [
+    {
+      "id": "field_1",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/dubai-property-hero.webp"
+    },
+    {
+      "id": "field_2",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Luxury property overlooking the Dubai skyline"
+    },
+    {
+      "id": "field_3",
+      "label": "About Cordova",
+      "kind": "text",
+      "value": "About Cordova"
+    },
+    {
+      "id": "field_4",
+      "label": "Property care,",
+      "kind": "text",
+      "value": "Property care,"
+    },
+    {
+      "id": "field_5",
+      "label": "elevated.",
+      "kind": "text",
+      "value": "elevated."
+    },
+    {
+      "id": "field_6",
+      "label": "A luxury property management company in Dubai, built around personal servic",
+      "kind": "text",
+      "value": "A luxury property management company in Dubai, built around personal service, exacting standards and complete peace of mind."
+    },
+    {
+      "id": "field_7",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/contact"
+    },
+    {
+      "id": "field_8",
+      "label": "Speak with our team",
+      "kind": "text",
+      "value": "Speak with our team"
+    },
+    {
+      "id": "field_9",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/property-management"
+    },
+    {
+      "id": "field_10",
+      "label": "Discover our services",
+      "kind": "text",
+      "value": "Discover our services"
+    },
+    {
+      "id": "field_11",
+      "label": "Dubai, United Arab Emirates",
+      "kind": "text",
+      "value": "Dubai, United Arab Emirates"
+    },
+    {
+      "id": "field_12",
+      "label": "Private service. Professional oversight. Enduring value.",
+      "kind": "text",
+      "value": "Private service. Professional oversight. Enduring value."
+    },
+    {
+      "id": "field_13",
+      "label": "Our story",
+      "kind": "text",
+      "value": "Our story"
+    },
+    {
+      "id": "field_14",
+      "label": "About",
+      "kind": "text",
+      "value": "About"
+    },
+    {
+      "id": "field_15",
+      "label": "Us",
+      "kind": "text",
+      "value": "Us"
+    },
+    {
+      "id": "field_16",
+      "label": "Cordova Properties is a luxury property management company based in Dubai, ",
+      "kind": "text",
+      "value": "Cordova Properties is a luxury property management company based in Dubai, dedicated to providing exceptional services for both property owners and tenants. Our goal is to elevate the property management experience through unparalleled luxury, professionalism, and attention to detail."
+    },
+    {
+      "id": "field_17",
+      "label": "Our comprehensive management packages include everything from detailed fina",
+      "kind": "text",
+      "value": "Our comprehensive management packages include everything from detailed financial reporting to bespoke maintenance services, ensuring your property remains in pristine condition. We take care of all the complexities, allowing you to enjoy the benefits of owning and leasing a luxury property without any of the hassle."
+    },
+    {
+      "id": "field_18",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/property-management"
+    },
+    {
+      "id": "field_19",
+      "label": "Know more",
+      "kind": "text",
+      "value": "Know more"
+    },
+    {
+      "id": "field_20",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/property-4.webp"
+    },
+    {
+      "id": "field_21",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Dubai skyline at sunset"
+    },
+    {
+      "id": "field_22",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/property-1.webp"
+    },
+    {
+      "id": "field_23",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Burj Khalifa and the Dubai skyline at sunset"
+    },
+    {
+      "id": "field_24",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/property-2.webp"
+    },
+    {
+      "id": "field_25",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Luxury living room with a fireplace and chandelier"
+    },
+    {
+      "id": "field_26",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/property-3.webp"
+    },
+    {
+      "id": "field_27",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Modern luxury villa with a swimming pool"
+    },
+    {
+      "id": "field_28",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/pages/Dubai-vision.webp"
+    },
+    {
+      "id": "field_29",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Emirati property owner overlooking Dubai's skyline"
+    },
+    {
+      "id": "field_30",
+      "label": "01",
+      "kind": "text",
+      "value": "01"
+    },
+    {
+      "id": "field_31",
+      "label": "Our Mission",
+      "kind": "text",
+      "value": "Our Mission"
+    },
+    {
+      "id": "field_32",
+      "label": "Our mission is to set the gold standard in the property management industry",
+      "kind": "text",
+      "value": "Our mission is to set the gold standard in the property management industry by delivering bespoke services that cater to the unique needs of our clients. We work tirelessly to manage and enhance your property investments with the utmost care, ensuring both owners and tenants enjoy a flawless experience befitting of the price they pay to occupy a luxury property."
+    },
+    {
+      "id": "field_33",
+      "label": "02",
+      "kind": "text",
+      "value": "02"
+    },
+    {
+      "id": "field_34",
+      "label": "Our Commitment to Excellence",
+      "kind": "text",
+      "value": "Our Commitment to Excellence"
+    },
+    {
+      "id": "field_35",
+      "label": "We pride ourselves on our commitment to excellence in every aspect of prope",
+      "kind": "text",
+      "value": "We pride ourselves on our commitment to excellence in every aspect of property management. Our team of highly skilled professionals bring a wealth of experience and expertise to the table, ensuring your property is managed to the highest standard. From maintenance to tenant relations, we handle every detail with precision and care."
+    },
+    {
+      "id": "field_36",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/contact"
+    },
+    {
+      "id": "field_37",
+      "label": "Contact us",
+      "kind": "text",
+      "value": "Contact us"
+    },
+    {
+      "id": "field_38",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/pages/woman-uae.webp"
+    },
+    {
+      "id": "field_39",
+      "label": "Image description",
+      "kind": "text",
+      "value": "UAE property professional working with a client"
+    },
+    {
+      "id": "field_40",
+      "label": "Our people",
+      "kind": "text",
+      "value": "Our people"
+    },
+    {
+      "id": "field_41",
+      "label": "Meet the team behind the standard.",
+      "kind": "text",
+      "value": "Meet the team behind the standard."
+    },
+    {
+      "id": "field_42",
+      "label": "Dedicated specialists united by discretion, responsiveness and an uncomprom",
+      "kind": "text",
+      "value": "Dedicated specialists united by discretion, responsiveness and an uncompromising eye for quality."
+    },
+    {
+      "id": "field_43",
+      "label": "Dubai's Trusted Property Management Partner",
+      "kind": "text",
+      "value": "Dubai's Trusted Property Management Partner"
+    },
+    {
+      "id": "field_44",
+      "label": "Effortlessly managing your property with expertise and precision.",
+      "kind": "text",
+      "value": "Effortlessly managing your property with expertise and precision."
+    },
+    {
+      "id": "field_45",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/property-management"
+    },
+    {
+      "id": "field_46",
+      "label": "Learn more",
+      "kind": "text",
+      "value": "Learn more"
+    },
+    {
+      "id": "field_47",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/dubai-property-hero.webp"
+    },
+    {
+      "id": "field_48",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Luxury Dubai property overlooking the skyline"
+    },
+    {
+      "id": "field_49",
+      "label": "Request a brochure and join our mailing list to keep up to date with the pr",
+      "kind": "text",
+      "value": "Request a brochure and join our mailing list to keep up to date with the property market in Dubai"
+    },
+    {
+      "id": "field_50",
+      "label": "Full Name",
+      "kind": "text",
+      "value": "Full Name"
+    },
+    {
+      "id": "field_51",
+      "label": "Email Address",
+      "kind": "text",
+      "value": "Email Address"
+    },
+    {
+      "id": "field_52",
+      "label": "Submit",
+      "kind": "text",
+      "value": "Submit"
+    }
+  ],
+  "properties-for-rent-dubai": [
+    {
+      "id": "field_1",
+      "label": "Image",
+      "kind": "image",
+      "value": "/images/optimized/dubai-property-hero.webp"
+    },
+    {
+      "id": "field_2",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Luxury residences overlooking the Dubai skyline"
+    },
+    {
+      "id": "field_3",
+      "label": "Dubai rental collection",
+      "kind": "text",
+      "value": "Dubai rental collection"
+    },
+    {
+      "id": "field_4",
+      "label": "Properties for rent",
+      "kind": "text",
+      "value": "Properties for rent"
+    },
+    {
+      "id": "field_5",
+      "label": "in Dubai.",
+      "kind": "text",
+      "value": "in Dubai."
+    },
+    {
+      "id": "field_6",
+      "label": "Our current rental collection is fully occupied. Connect with our team to h",
+      "kind": "text",
+      "value": "Our current rental collection is fully occupied. Connect with our team to hear about new residences as they become available."
+    },
+    {
+      "id": "field_7",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/contact"
+    },
+    {
+      "id": "field_8",
+      "label": "Contact our team",
+      "kind": "text",
+      "value": "Contact our team"
+    },
+    {
+      "id": "field_9",
+      "label": "Be first to know",
+      "kind": "text",
+      "value": "Be first to know"
+    },
+    {
+      "id": "field_10",
+      "label": "Looking for your next Dubai residence?",
+      "kind": "text",
+      "value": "Looking for your next Dubai residence?"
+    },
+    {
+      "id": "field_11",
+      "label": "Tell us what you are looking for and we will connect you with suitable oppo",
+      "kind": "text",
+      "value": "Tell us what you are looking for and we will connect you with suitable opportunities when new managed properties become available."
+    },
+    {
+      "id": "field_12",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "/contact"
+    },
+    {
+      "id": "field_13",
+      "label": "Register your interest",
+      "kind": "text",
+      "value": "Register your interest"
+    },
+    {
+      "id": "field_14",
+      "label": "Our portfolio",
+      "kind": "text",
+      "value": "Our portfolio"
+    },
+    {
+      "id": "field_15",
+      "label": "Recently managed Dubai residences",
+      "kind": "text",
+      "value": "Recently managed Dubai residences"
+    },
+    {
+      "id": "field_16",
+      "label": "Explore examples from our managed portfolio. These residences may not curre",
+      "kind": "text",
+      "value": "Explore examples from our managed portfolio. These residences may not currently be available; contact the team for current rental opportunities."
+    }
+  ],
+  "contact": [
+    {
+      "id": "field_1",
+      "label": "Image",
+      "kind": "image",
+      "value": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=85"
+    },
+    {
+      "id": "field_2",
+      "label": "Image description",
+      "kind": "text",
+      "value": "Dubai skyline and luxury property"
+    },
+    {
+      "id": "field_3",
+      "label": "Contact Cordova",
+      "kind": "text",
+      "value": "Contact Cordova"
+    },
+    {
+      "id": "field_4",
+      "label": "Let's discuss your",
+      "kind": "text",
+      "value": "Let's discuss your"
+    },
+    {
+      "id": "field_5",
+      "label": "property goals.",
+      "kind": "text",
+      "value": "property goals."
+    },
+    {
+      "id": "field_6",
+      "label": "Contact Cordova's Dubai team for property management, leasing support, tena",
+      "kind": "text",
+      "value": "Contact Cordova's Dubai team for property management, leasing support, tenant assistance and property-care enquiries."
+    },
+    {
+      "id": "field_7",
+      "label": "Start a conversation",
+      "kind": "text",
+      "value": "Start a conversation"
+    },
+    {
+      "id": "field_8",
+      "label": "Personal attention from the first enquiry.",
+      "kind": "text",
+      "value": "Personal attention from the first enquiry."
+    },
+    {
+      "id": "field_9",
+      "label": "Whether you are an owner seeking professional oversight or a tenant looking",
+      "kind": "text",
+      "value": "Whether you are an owner seeking professional oversight or a tenant looking for support, our Dubai team is ready to assist."
+    },
+    {
+      "id": "field_10",
+      "label": "Call our team",
+      "kind": "text",
+      "value": "Call our team"
+    },
+    {
+      "id": "field_11",
+      "label": "Email",
+      "kind": "text",
+      "value": "Email"
+    },
+    {
+      "id": "field_12",
+      "label": "Office",
+      "kind": "text",
+      "value": "Office"
+    },
+    {
+      "id": "field_13",
+      "label": "Response",
+      "kind": "text",
+      "value": "Response"
+    },
+    {
+      "id": "field_14",
+      "label": "Our team will respond to your enquiry as soon as possible.",
+      "kind": "text",
+      "value": "Our team will respond to your enquiry as soon as possible."
+    },
+    {
+      "id": "field_15",
+      "label": "Private enquiry",
+      "kind": "text",
+      "value": "Private enquiry"
+    },
+    {
+      "id": "field_16",
+      "label": "How can we help?",
+      "kind": "text",
+      "value": "How can we help?"
+    },
+    {
+      "id": "field_17",
+      "label": "Share a few details and a member of the Cordova team will be in touch.",
+      "kind": "text",
+      "value": "Share a few details and a member of the Cordova team will be in touch."
+    },
+    {
+      "id": "field_18",
+      "label": "Cordova Property Management",
+      "kind": "text",
+      "value": "Cordova Property Management"
+    },
+    {
+      "id": "field_19",
+      "label": "Professional property management across Dubai.",
+      "kind": "text",
+      "value": "Professional property management across Dubai."
+    },
+    {
+      "id": "field_20",
+      "label": "Button / link destination",
+      "kind": "link",
+      "value": "https://www.cordovaproperty.com"
+    },
+    {
+      "id": "field_21",
+      "label": "www.cordovaproperty.com",
+      "kind": "text",
+      "value": "www.cordovaproperty.com"
+    }
+  ],
+  "blog": [
+    {
+      "id": "field_1",
+      "label": "Cordova journal",
+      "kind": "text",
+      "value": "Cordova journal"
+    },
+    {
+      "id": "field_2",
+      "label": "News and insights on",
+      "kind": "text",
+      "value": "News and insights on"
+    },
+    {
+      "id": "field_3",
+      "label": "Dubai real estate.",
+      "kind": "text",
+      "value": "Dubai real estate."
+    },
+    {
+      "id": "field_4",
+      "label": "Practical guidance and perspectives for Dubai landlords, tenants and proper",
+      "kind": "text",
+      "value": "Practical guidance and perspectives for Dubai landlords, tenants and property investors."
+    },
+    {
+      "id": "field_5",
+      "label": "Featured insight",
+      "kind": "text",
+      "value": "Featured insight"
+    },
+    {
+      "id": "field_6",
+      "label": "Latest edition",
+      "kind": "text",
+      "value": "Latest edition"
+    },
+    {
+      "id": "field_7",
+      "label": "Read the article",
+      "kind": "text",
+      "value": "Read the article"
+    },
+    {
+      "id": "field_8",
+      "label": "Property intelligence.",
+      "kind": "text",
+      "value": "Property intelligence."
+    },
+    {
+      "id": "field_9",
+      "label": "Explore guidance and market perspectives from the Cordova team.",
+      "kind": "text",
+      "value": "Explore guidance and market perspectives from the Cordova team."
+    },
+    {
+      "id": "field_10",
+      "label": "Read more",
+      "kind": "text",
+      "value": "Read more"
+    },
+    {
+      "id": "field_11",
+      "label": "Previous",
+      "kind": "text",
+      "value": "Previous"
+    },
+    {
+      "id": "field_12",
+      "label": "Page",
+      "kind": "text",
+      "value": "Page"
+    },
+    {
+      "id": "field_13",
+      "label": "of",
+      "kind": "text",
+      "value": "of"
+    },
+    {
+      "id": "field_14",
+      "label": "Next",
+      "kind": "text",
+      "value": "Next"
+    }
+  ]
+}

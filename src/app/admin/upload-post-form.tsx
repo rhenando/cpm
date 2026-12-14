@@ -1,5 +1,6 @@
 "use client";
 
+import { FormLoadingOverlay } from "@/components/form-loading-overlay";
 import { FileText, ImageIcon, Upload } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { publishPost } from "./actions";
@@ -47,7 +48,7 @@ export function UploadPostForm() {
   }
 
   return (
-    <form action={publishPost} onSubmit={validateUpload} className="grid gap-7">
+    <form action={publishPost} onSubmit={validateUpload} className="grid gap-7"><FormLoadingOverlay label="Uploading and preparing articles..." />
       {error ? (
         <p role="alert" className="border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-800">
           {error}

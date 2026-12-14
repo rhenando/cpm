@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/app-link";
 import { ArrowLeft, Eye } from "lucide-react";
 import { notFound } from "next/navigation";
 import { BlogArticle } from "@/components/blog-article";
@@ -31,7 +31,7 @@ export default async function PostPreviewPage({ params }: { params: Promise<{ id
           <div className="flex items-center gap-2 text-sm font-bold">
             <Eye size={17} aria-hidden /> Private article preview
           </div>
-          <Link href="/admin" className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider hover:text-[#bd8f13]">
+          <Link href="/admin/posts" className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider hover:text-[#bd8f13]">
             <ArrowLeft size={15} aria-hidden /> Back to uploads
           </Link>
         </div>
