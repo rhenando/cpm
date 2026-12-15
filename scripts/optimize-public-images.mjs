@@ -6,8 +6,9 @@ const jobs = [
   ["public/images/pages/relaxing-with-dubai-skyline.png", "public/images/optimized/relaxing-with-dubai-skyline.webp", 1600, 80],
   ["public/images/pages/mainimg.jpeg", "public/images/optimized/modern-living-room-960.webp", 960, 80],
   ["public/images/articles/Dubai-PropertyBlog4.jpg", "public/images/optimized/dubai-property-hero.webp", 1200, 60],
-  ["public/images/brand/CPM-primary-logo-header.png", "public/images/optimized/cordova-logo-header.webp", 300, 88],
-  ["public/images/brand/CPM-primary-logo-footer.png", "public/images/optimized/cordova-logo-footer.webp", 300, 88],
+  // Cover the largest logo (192 CSS px) at 3x density; WebP quality 100 is lossless.
+  ["public/images/brand/CPM-primary-logo-header.png", "public/images/optimized/cordova-logo-header.webp", 600, 100],
+  ["public/images/brand/CPM-primary-logo-footer.png", "public/images/optimized/cordova-logo-footer.webp", 600, 100],
   ["public/images/pages/cris4.jpg", "public/images/optimized/cris4.webp", 1000, 80],
   ["public/images/pages/joy1.jpg", "public/images/optimized/joy1.webp", 1000, 80],
   ["public/images/pages/rose1.jpg", "public/images/optimized/rose1.webp", 1000, 80],
@@ -22,7 +23,9 @@ const jobs = [
   ["public/images/articles/modern-cozy-living-room-wooden-wall-texture-background-interior-design-3d-rendering-scaled.jpg", "public/images/optimized/modern-living-room.webp", 1600, 80]
 ];
 
-for (const [input, output, maxWidth, quality] of jobs) {
+// Allow logo-only regeneration without rewriting unrelated images or favicons.
+const logosOnly = process.argv.includes("--logos-only");
+for (const [input, output, maxWidth, quality] of jobs.filter(([input]) => !logosOnly || input.startsWith("public/images/brand/"))) {
   const source = await readFile(input);
   const image = await loadImage(source);
   const scale = Math.min(1, maxWidth / image.width);
@@ -35,4 +38,4 @@ for (const [input, output, maxWidth, quality] of jobs) {
   process.stdout.write(`${input} -> ${output} (${width}x${height}, ${extname(output).slice(1)})\n`);
 }
 
-await import("./generate-favicons.mjs");
+if (!logosOnly) await import("./generate-favicons.mjs");
