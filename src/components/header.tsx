@@ -43,15 +43,15 @@ export function Header({ settings = defaultSiteSettings, navigation = navItems }
         </div>
       </div>
       <div className="container flex h-16 items-center justify-between gap-4 sm:h-20 sm:gap-6">
-        <Link href="/" className="flex items-center gap-3" aria-label="Cordova Property home">
+        <Link href="/" className="flex shrink-0 items-center gap-3" aria-label="Cordova Property home">
           <Image
             src={settings.headerLogo}
             alt={settings.siteName}
             width={220}
-            height={90}
+            height={70}
             priority
             unoptimized
-            className="h-auto w-36 object-contain sm:w-44"
+            className="h-auto max-h-14 w-44 object-contain sm:max-h-[4.5rem] sm:w-[220px]"
           />
         </Link>
         <nav className="hidden items-center gap-6 lg:flex">
