@@ -62,7 +62,8 @@ export default async function RootLayout({
       <body className={montserrat.variable}>
         <JsonLd data={[organizationJsonLd(settings), websiteJsonLd()]} />
         <SiteChrome><Header settings={settings} navigation={navigation} /></SiteChrome>
-        <div id="site-content">{children}</div>
+        {/* Keep the footer below the viewport while streamed page content loads. */}
+        <div id="site-content" className="min-h-screen">{children}</div>
         <SiteChrome><Footer settings={settings} /></SiteChrome>
         <Analytics />
       </body>

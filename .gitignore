@@ -12,8 +12,22 @@ build/
 # local content backups (large and may contain database content)
 backups/
 
+# local reports, content reviews, and analytics exports
+/exports/
+
+# standalone owner content-review tooling
+/scripts/extract-website-content.mjs
+/scripts/extract-website-content.README.txt
+
+# generated test and browser reports
+/coverage/
+/playwright-report/
+/test-results/
+/blob-report/
+
 # logs
 *.log
+*.err
 dev.err
 dev.log
 npm-debug.log*

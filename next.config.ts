@@ -1,5 +1,11 @@
 import type { NextConfig } from "next";
 
+// NEXT_PUBLIC_* values are frozen into the browser bundle at build time.
+// Do not ship a production deployment with enquiry measurement silently disabled.
+if (process.env.VERCEL_ENV === "production" && !/^G-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "")) {
+  throw new Error("Production analytics requires NEXT_PUBLIC_GA_MEASUREMENT_ID. Set the confirmed GA4 web-stream ID in Vercel's Production environment, then rebuild.");
+}
+
 function configuredSupabaseHostname() {
   try {
     return process.env.NEXT_PUBLIC_SUPABASE_URL
@@ -33,7 +39,12 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // Existing external links still point to these pre-rebuild article URLs.
-      ...["rental-yields-dubai-marina-vs-downtown", "dubai-property-management-fees-overpaying"].map((slug) => ({
+      ...[
+        "rental-yields-dubai-marina-vs-downtown",
+        "dubai-property-management-fees-overpaying",
+        "dubai-subletting-legal-process",
+        "rera-compliant-late-rent-recovery-guide-dubai"
+      ].map((slug) => ({
         source: `/${slug}`,
         destination: `https://www.cordovaproperty.com/blog/${slug}`,
         permanent: true
